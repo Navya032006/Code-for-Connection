@@ -40,7 +40,7 @@ A smart web platform built during a hackathon to help people quickly recover los
 ---
 
 ## 📁 Project Structure
-
+```
 your-project/
 ├── frontend/
 │   ├── public/
@@ -63,7 +63,7 @@ your-project/
 │   └── uploads/
 └── database/
     └── schema.sql
-
+```
 ---
 
 ## ⚙️ Setup Instructions
